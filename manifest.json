@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "知止",
+  "version": "0.10",
+  "description": "边读边划、边读边画的书房；打开 B 站时先停一下。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqkRJ6E8HxZxOhfkDsmAh9DTnxSsv0SiO+3XsnM2QCr1zW2Y6geBYIu5emEyisSFqQzKWL6EvPN08u5poOKEsJYlDv/eMRfNpRS0rw1bEuVx1cr65/GRTu+ANDn4jkEy5NdTEiy76i7jeI6pZ0MbojexhG23MpIbtpIRJ1ivQ8dvy/vBeAP3tw07+Po86nNBPdE/UaAQhz7jHoHjRE5fzHG99AcU9VBqgyFAwIg5T2I0u2/xMXMbkH+6U9wLGSKptOGU+fcVCF4H4+7De3+AZLmAPxhASe4fiYKaRz3TUPPWYUVdD59Q1v+MU5GcAoIJ23Yo598pCgyeXJ4vd32aGPQIDAQAB",
+  "permissions": [
+    "webNavigation",
+    "storage",
+    "unlimitedStorage",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "打开知止（Alt+Z）"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Z"
+      }
+    }
+  }
+}
